@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- house -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,29 L82,52 Q84,54 81,55 L77,55 L77,79 Q77,82 74,82 L34,82 Q31,82 31,79 L31,55 L27,55 Q24,54 26,52 Z" />
+    <!-- hammer -->
+    <group android:rotation="-40" android:pivotX="54" android:pivotY="64">
+        <path android:fillColor="#B0401F" android:pathData="M52,56 L56,56 L56,79 Q56,81 54,81 Q52,81 52,79 Z" />
+        <path android:fillColor="#B0401F" android:pathData="M44,49 Q44,47 46,47 L62,47 Q65,47 65,50 L65,52 Q65,55 62,55 L46,55 Q44,55 44,53 Z" />
+    </group>
+</vector>
