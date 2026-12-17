@@ -221,8 +221,8 @@ fun AuthScreen(vm: AuthViewModel = viewModel(factory = AuthViewModel.Factory)) {
                         modifier = Modifier.fillMaxWidth(),
                     )
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Field(s.apartment, { v -> vm.edit { copy(apartment = v) } }, "Квартира", Icons.Outlined.Home, keyboard = KeyboardType.Number, modifier = Modifier.weight(0.8f))
-                        Field(s.phone, { v -> vm.edit { copy(phone = v) } }, "Телефон", Icons.Outlined.Phone, keyboard = KeyboardType.Phone, modifier = Modifier.weight(1.2f))
+                        Field(s.apartment, { v -> vm.edit { copy(apartment = v) } }, "Кв.", Icons.Outlined.Home, keyboard = KeyboardType.Number, modifier = Modifier.weight(0.75f))
+                        Field(s.phone, { v -> vm.edit { copy(phone = v) } }, "Телефон", Icons.Outlined.Phone, keyboard = KeyboardType.Phone, modifier = Modifier.weight(1.25f))
                     }
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Checkbox(s.rulesAccepted, onCheckedChange = { v -> vm.edit { copy(rulesAccepted = v) } })
